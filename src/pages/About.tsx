@@ -53,7 +53,7 @@ export default function About() {
             </a>
             {/* Secondary action: outlined, so "Hire Me" stays the primary CTA. */}
             <a
-              href={`${base}CV.pdf`}
+              href={`${base}CV-JHON-LIMA.pdf`}
               target="_blank"
               rel="noopener noreferrer"
               style={{
