@@ -183,10 +183,10 @@ export default function Contact() {
                   <div>
                     <p className="font-medium text-gray-900 dark:text-white">{t.contact.phoneLabel}</p>
                     <a
-                      href="tel:+51976411888"
+                      href="tel:+51916675791"
                       className="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
                     >
-                      +51 976 411 888
+                      +51 916 675 791
                     </a>
                   </div>
                 </div>
