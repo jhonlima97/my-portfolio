@@ -198,7 +198,7 @@ export default function Contact() {
                   </svg>
                   <div>
                     <p className="font-medium text-gray-900 dark:text-white">{t.contact.locationLabel}</p>
-                    <p className="text-gray-600 dark:text-gray-400">Chiclayo, Lambayeque, Peru</p>
+                    <p className="text-gray-600 dark:text-gray-400">Lima, Lima, Peru</p>
                   </div>
                 </div>
               </div>
